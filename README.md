@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.jpg" alt="Oddblock Skills" width="100%">
+  <img src="assets/oddblock-banner.jpg" alt="Oddblock Skills" width="100%">
 </p>
 
 <p align="center">
@@ -50,7 +50,7 @@ More drop as we build them. Watch the repo or join the [Discord](https://discord
 This is how we built the **Gobble Rail**, the Thanksgiving railgun in Spear The Fish. It started as one sentence and ended as a 3D gun in the game.
 
 <p align="center">
-  <img src="assets/weapon-pipeline.jpg" alt="Concept, parts map, built model" width="100%">
+  <img src="assets/gobble-rail-pipeline.jpg" alt="Concept, parts map, built model" width="100%">
 </p>
 
 **What the skill does**
@@ -68,7 +68,7 @@ This is how we built the **Gobble Rail**, the Thanksgiving railgun in Spear The 
 </p>
 
 <p align="center">
-  <img src="assets/weapon-firing.jpg" alt="Gobble Rail firing" width="85%"><br>
+  <img src="assets/gobble-rail-firing.jpg" alt="Gobble Rail firing" width="85%"><br>
   <sub>Then it fires.</sub>
 </p>
 
