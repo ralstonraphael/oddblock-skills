@@ -68,7 +68,7 @@ This is how we built the **Gobble Rail**, the Thanksgiving railgun in Spear The 
 </p>
 
 <p align="center">
-  <img src="assets/weapon-firing.jpg" alt="Gobble Rail firing" width="70%"><br>
+  <img src="assets/weapon-firing.jpg" alt="Gobble Rail firing" width="85%"><br>
   <sub>Then it fires.</sub>
 </p>
 
