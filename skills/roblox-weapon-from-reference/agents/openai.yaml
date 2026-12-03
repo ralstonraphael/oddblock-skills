@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Weapons from Reference"
+  short_description: "Build, refine, and test weapons from reference art"
+  default_prompt: "Use $roblox-weapon-from-reference to build this weapon from the reference image and verify its alignment and in-game behavior."
