@@ -3,13 +3,14 @@
 </p>
 
 <p align="center">
-  <b>Claude skills from the team behind Spear The Fish on Roblox.</b><br>
+  <b>Agent skills from the team behind Spear The Fish on Roblox.</b><br>
   The same instructions our agents follow to build our game, one skill at a time.
 </p>
 
 <p align="center">
   <a href="#install">Install</a> ·
   <a href="#skills">Skills</a> ·
+  <a href="#the-depth-method">The Depth Method</a> ·
   <a href="#weapons-from-reference">Weapons from Reference</a> ·
   <a href="https://discord.gg/hyUh2VCseQ">Discord</a>
 </p>
@@ -18,28 +19,38 @@
 
 ## Install
 
-Paste this to your agent (Claude Code, Codex, or anything that reads skills):
+Paste this into Claude Code or Codex to install a skill for your project. Replace `depth-method` with the skill you want.
 
 ```text
-Clone https://github.com/ralstonraphael/oddblock-skills and copy the skills in its skills/ folder into ~/.claude/skills/. Then tell me which ones you installed.
+Clone or update https://github.com/ralstonraphael/oddblock-skills. Install skills/depth-method in my current project under .claude/skills/ for Claude Code or .agents/skills/ for Codex. Then tell me how to invoke it.
 ```
 
-Or do it yourself:
-
-```bash
-git clone https://github.com/ralstonraphael/oddblock-skills.git
-cp -R oddblock-skills/skills/* ~/.claude/skills/
-```
-
-Restart your agent and the skills load on their own. To get new skills later, run `git pull` in the repo and copy again.
+Invoke `/depth-method` in Claude Code or `$depth-method` in Codex. If it does not appear, start a new session in the project. To run the workflow directly in your current chat, use the prompt in [The Depth Method](#the-depth-method).
 
 ## Skills
 
 | Skill | What it makes | Needs |
 |---|---|---|
 | [**roblox-weapon-from-reference**](skills/roblox-weapon-from-reference) | A game-ready Roblox weapon from a reference image or a one-line idea | Blender |
+| [**depth-method**](skills/depth-method) | Aligned depth maps and editable Blender props checked against a reference | Python, Blender for modeling |
 
 More drop as we build them. Watch the repo or join the [Discord](https://discord.gg/hyUh2VCseQ) to catch them.
+
+---
+
+## The Depth Method
+
+Attach your reference image in Claude Code or Codex and paste this into the same chat:
+
+```text
+Clone or update https://github.com/ralstonraphael/oddblock-skills in a scratch folder. Read skills/depth-method/SKILL.md and use it on my attached reference. Generate and show me the depth map, then build the model in Blender and show me the render overlay and other angles.
+```
+
+For just the map, replace the last sentence with “Generate the aligned depth map and show me how to read it.” The agent needs terminal access to the image and Python. On the first run it sets up an isolated environment and downloads the official [Depth Anything V2 Small model](https://huggingface.co/depth-anything/Depth-Anything-V2-Small-hf). Inference runs locally. A full build also needs Blender.
+
+![Original Blender radio and its aligned Depth Anything map. A marks the nearer tuning knob and B marks the farther side of the case.](assets/depth-method-radio.jpg)
+
+The colour image shows what to trace. On the map, lighter shades predict nearer visible surfaces. The agent samples those surfaces to guide the build, then checks the match with a camera-aligned render overlay. Sight lines from a single image leave hidden geometry and absolute dimensions uncertain. The skill checks other angles and records any assumptions the build makes about them.
 
 ---
 
