@@ -1,0 +1,7 @@
+{
+  "resolution": [1920, 1080],
+  "base": {"exposure": -0.55, "saturation": 0.8},
+  "groups": [
+    {"name": "Subject", "objects": ["Cube"], "exposure": 0.6, "saturation": 1.1}
+  ]
+}

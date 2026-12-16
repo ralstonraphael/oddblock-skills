@@ -10,6 +10,7 @@
 <p align="center">
   <a href="#install">Install</a> ·
   <a href="#skills">Skills</a> ·
+  <a href="#roblox-thumbnail-lab">Thumbnail Lab</a> ·
   <a href="#the-depth-method">The Depth Method</a> ·
   <a href="#weapons-from-reference">Weapons from Reference</a> ·
   <a href="https://discord.gg/hyUh2VCseQ">Discord</a>
@@ -31,10 +32,27 @@ Invoke `/depth-method` in Claude Code or `$depth-method` in Codex. If it does no
 
 | Skill | What it makes | Needs |
 |---|---|---|
+| [**roblox-thumbnail-lab**](skills/roblox-thumbnail-lab) | Stage a Blender shot and compare covers or icons in a simulated Roblox Home feed | Python 3.9+, optional Blender 5.x and Pillow |
 | [**roblox-weapon-from-reference**](skills/roblox-weapon-from-reference) | A game-ready Roblox weapon from a reference image or a one-line idea | Blender |
 | [**depth-method**](skills/depth-method) | Aligned depth maps and editable Blender props checked against a reference | Python, Blender for modeling |
 
 More drop as we build them. Watch the repo or join the [Discord](https://discord.gg/hyUh2VCseQ) to catch them.
+
+---
+
+## Roblox Thumbnail Lab
+
+Can someone tell what your game is about in **1.5 seconds**? Try the [Home simulator](skills/roblox-thumbnail-lab/references/simulator.md) with your own game art. Switch between the current thumbnail and a new one in the same spot, shuffle the games around it, then show a friend the phone view and ask what they noticed first.
+
+Attach a screenshot, your current cover and a few reference images in Claude Code or Codex. Paste this into the same chat.
+
+```text
+Clone or update https://github.com/ralstonraphael/oddblock-skills in a scratch folder. Read skills/roblox-thumbnail-lab/SKILL.md. Use my attachments to plan three different thumbnails around what players actually do. If I supplied a Blender scene, stage the shots in a copy and render them. Build the offline Home preview with my current cover as the control, show me phone and desktop sizes, and explain which design you would test first.
+```
+
+**Already have artwork?** The simulator runs locally with Python 3.9+ and opens as a single HTML file. The glance test shows what a viewer noticed. Measure actual clicks and plays in Roblox.
+
+**Starting from models?** Follow the [Blender walkthrough](skills/roblox-thumbnail-lab/references/blender.md) for posing, lighting, separate subject and background grades, an editable scene and a phone-size review sheet. The [example settings](skills/roblox-thumbnail-lab/examples) work with Blender's default scene so you can try the render and export steps before bringing in your own assets.
 
 ---
 

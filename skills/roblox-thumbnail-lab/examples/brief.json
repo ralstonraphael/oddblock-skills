@@ -1,0 +1,7 @@
+{
+  "game": "My Game",
+  "covers": [
+    {"name": "Subject lighting", "file": "out/thumbnail.jpg", "control": "out/beauty.png"}
+  ],
+  "peers": []
+}

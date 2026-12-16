@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Thumbnail Lab"
+  short_description: "Plan, make and test Roblox covers and game icons"
+  default_prompt: "Use $roblox-thumbnail-lab to research my game’s niche, make three distinct thumbnails from my assets and compare them in a phone and desktop Home preview."
