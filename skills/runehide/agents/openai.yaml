@@ -1,0 +1,4 @@
+interface:
+  display_name: "Runehide"
+  short_description: "Build and rig pixel-textured creatures in Blender"
+  default_prompt: "Use $runehide to make an original fantasy creature in Blender with a rig, pixel textures, and verified game exports."

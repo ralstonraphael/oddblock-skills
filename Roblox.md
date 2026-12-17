@@ -30,6 +30,7 @@ Looking for a video example? Start with the [SVG robot](skills/roblox-stud-icons
 
 | I want to… | Open this skill | What you need |
 | --- | --- | --- |
+| Build a pixel-textured creature with a working rig | [Runehide](skills/runehide) · [Choose a body plan](skills/runehide/references/starters.jpg) · [Four more shapes](skills/runehide/references/field.jpg) | Python 3.10+ and Blender 5.2 |
 | Make an editable companion from a single brief | [One Prompt Pets](skills/roblox-one-prompt-pets/SKILL.md) · [Try the prompt](skills/roblox-one-prompt-pets/PROMPT.txt) | Blender |
 | Build a collection of distinct animals in one style | [Animal Batch](skills/roblox-animal-batch/SKILL.md) · [Try the prompt](skills/roblox-animal-batch/PROMPT.txt) | Blender and a theme or species list |
 | Rig a creature made of Parts and check for gaps | [Blocky rig](skills/roblox-blocky-rig/SKILL.md) | An isolated Studio test place |

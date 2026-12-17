@@ -10,6 +10,8 @@ Start with the [workflow router](skills/blender-workflow-router/SKILL.md) if you
 
 Follow the [installation guide](README.md) and keep the `blender-*` folders together so the skills can find their shared references. To build or inspect a scene, your agent needs access to Blender through a configured connection or a local Blender executable. The skills include instructions and checklists only.
 
+For pixel-textured animals, [Runehide](skills/runehide) is a separate, self-contained creature builder with eight body plans and automatic rigs. It runs with Python 3.10+ and Blender 5.2.
+
 ## Build a model
 
 | What are you making? | Choose a skill |

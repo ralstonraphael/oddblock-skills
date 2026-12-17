@@ -14,6 +14,7 @@ Find a skill from a video, then [install it](#install) or open the example and p
 
 | Saw this in a video? | Get the skill | Try it |
 | --- | --- | --- |
+| Build and rig pixel-textured creatures | [Runehide](skills/runehide) | [Eight body plans](#runehide) · [Rig demo](skills/runehide/references/rig.jpg) |
 | Preview a thumbnail in Roblox Home | [Thumbnail Lab](skills/roblox-thumbnail-lab) | [Phone and desktop test](#roblox-thumbnail-lab) |
 | Draw the robot icon without image generation | [Stud Icons](skills/roblox-stud-icons) | [Smooth and studded SVG](skills/roblox-stud-icons/START.md) |
 | Match the look of an icon pack | [Consistent Roblox Icons](skills/consistent-roblox-icons) | [Two prompts](skills/consistent-roblox-icons/references/prompts.md) · [Original pack by gvesster](https://gvesster.itch.io/free-icon-pack) |
@@ -28,7 +29,7 @@ Find a skill from a video, then [install it](#install) or open the example and p
 
 ### Browse by task
 
-- **[19 Roblox skills](Roblox.md)** cover icons, menus, thumbnails, animation, effects, pets, modeling and game design.
+- **[20 Roblox skills](Roblox.md)** cover icons, menus, thumbnails, animation, effects, pets, modeling and game design.
 - **[40 Blender skills](Blender.md)** cover modeling through export. Start with the workflow router for a multi-step job. This collection adapts [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and includes the upstream MIT license.
 - **[7 more creator tools](More.md)** cover video editing, reading frames, writing, industrial modeling and browser checks.
 
@@ -45,6 +46,18 @@ Start a new session if the skill doesn't appear. Use `/roblox-stud-icons` in Cla
 **Just trying a prompt?** Open the repo's `skills` directory in your coding assistant so the example paths resolve. You can read any `SKILL.md` on GitHub before running anything. Keep API keys out of prompts and Discord.
 
 **Need help?** In [Oddblock Studios](https://discord.gg/hyUh2VCseQ), search **#prompt-library** for the video topic. For setup problems, post the skill name, the app you used and the error in **#ai-help**. Share finished work in **#show-your-build**.
+
+---
+
+## Runehide
+
+Start with a shape and a movement. A crab closes one pincer while six feet stay planted. A sky ray folds its fins along a continuous curved body. [Runehide](skills/runehide) gives you eight starting body plans, a worked remix and a 141-tile pixel atlas. Thanks to **Danny** for helping make the Pixel Texture skill used for the original atlas.
+
+[![A sky ray, reef crab, mushroom snail and desert hopper built in Blender with Runehide.](skills/runehide/references/field.jpg)](skills/runehide)
+
+[Choose a body plan](skills/runehide/references/starters.jpg) · [Try the example prompt](skills/runehide#try-it-in-codex-or-claude-code) · [See the rig bend](skills/runehide/references/rig.jpg)
+
+Use Python 3.10+ and Blender 5.2. The launcher builds a textured rig and checks the Blender, GLB and FBX files in a fresh Blender process.
 
 ---
 
