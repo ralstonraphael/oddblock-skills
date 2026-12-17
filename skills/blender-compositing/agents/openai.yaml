@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Compositing"
+  short_description: "Finish render passes, grading, and delivery"
+  default_prompt: "Use $blender-compositing to handle the compositing for this Blender request."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Game Genre Direction"
+  short_description: "Design assets around gameplay readability"
+  default_prompt: "Use $blender-game-genre-direction to handle the game genre direction for this Blender request."

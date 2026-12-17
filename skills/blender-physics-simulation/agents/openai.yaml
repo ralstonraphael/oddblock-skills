@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Physics Simulation"
+  short_description: "Build rigid, soft-body, and destruction sims"
+  default_prompt: "Use $blender-physics-simulation to handle the physics simulation for this Blender request."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Creature Modeling"
+  short_description: "Create animation-ready creatures and monsters"
+  default_prompt: "Use $blender-creature-modeling to handle the creature modeling for this Blender request."

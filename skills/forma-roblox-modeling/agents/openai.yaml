@@ -1,0 +1,4 @@
+interface:
+  display_name: "Forma Models for Roblox"
+  short_description: "Build Roblox-ready 3D models as code in Forma, in milliseconds"
+  default_prompt: "Use $forma-roblox-modeling to build this model in Forma, check it from four sides, and export it for Roblox."

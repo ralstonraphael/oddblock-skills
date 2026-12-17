@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Retopology"
+  short_description: "Build clean game and deformation topology"
+  default_prompt: "Use $blender-retopology to handle the retopology for this Blender request."

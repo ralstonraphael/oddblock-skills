@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Visual Effects"
+  short_description: "Create smoke, fire, particles, trails, and volumes"
+  default_prompt: "Use $blender-visual-effects to handle the visual effects for this Blender request."

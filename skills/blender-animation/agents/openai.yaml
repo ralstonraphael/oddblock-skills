@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Animation"
+  short_description: "Animate characters, cameras, props, and mechanisms"
+  default_prompt: "Use $blender-animation to handle the animation for this Blender request."

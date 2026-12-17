@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Look Development"
+  short_description: "Refine shading, lighting, and visual read"
+  default_prompt: "Use $blender-look-development to handle the look development for this Blender request."

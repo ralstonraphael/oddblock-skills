@@ -1,0 +1,4 @@
+interface:
+  display_name: "De-slop"
+  short_description: "Make writing direct, specific, and human"
+  default_prompt: "Use $de-slop to rewrite this text so it is concise, natural, and free of AI-style filler."

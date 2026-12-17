@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Pet VFX"
+  short_description: "Bind anime effects to animated animal features"
+  default_prompt: "Use $roblox-pet-vfx to design steady skin lighting and natural particles that drift from varied regions of my pet’s moving body in Roblox Studio."

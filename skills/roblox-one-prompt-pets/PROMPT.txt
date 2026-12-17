@@ -1,0 +1,5 @@
+Read roblox-one-prompt-pets/SKILL.md. In one run, build two original 3D pets for my Roblox game in Blender. Make a little crystal dragon whose wings fold before it lifts off and a sunrise fox whose five tails fan out when it hops.
+
+Give each pet a distinct silhouette, expressive eyes, tiny paws and details that hold up from the back. Add subtle raised square studs across broad surfaces. Keep the eyes, face details, gems and trim smooth.
+
+Make a seamless six-second idle for each. Render the front, side, back, three-quarter view and a 96 px icon. Inspect the renders, fix issues and rerun the checks. Give me the editable .blend files, build scripts, texture maps, previews and triangle counts. Keep it local.

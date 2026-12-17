@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Hair Grooming"
+  short_description: "Create hair, fur, and real-time hair cards"
+  default_prompt: "Use $blender-hair-grooming to handle the hair grooming for this Blender request."

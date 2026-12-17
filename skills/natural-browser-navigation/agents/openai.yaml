@@ -1,0 +1,4 @@
+interface:
+  display_name: "Natural Browser Navigation"
+  short_description: "Browse websites through visible UI controls"
+  default_prompt: "Use $natural-browser-navigation to navigate this website and verify the requested result."

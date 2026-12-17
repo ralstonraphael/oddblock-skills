@@ -1,0 +1,40 @@
+# Speargun built from Forma-Pipe primitives.
+# The gun points down +X and Z is up. Each named part exports as its own mesh with --scene.
+
+# Stock body, beveled so it doesn't look like a raw block.
+body = box(2.6, 0.22, 0.28, at=(-0.4, 0, 0))
+  | bevel(vertical, 0.05, segs=2)
+  | mat("dark_wood", color=(0.36, 0.24, 0.16), metallic=0.0, roughness=0.7)
+
+# Rear butt pad.
+butt = box(0.3, 0.26, 0.42, at=(-1.75, 0, 0))
+  | bevel(vertical, 0.06, segs=2)
+  | mat("rubber_black", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.9)
+
+# Barrel runs along the top of the body, with a wider muzzle ring at the front.
+barrel = cyl(0.09, 3.2, axis=x, at=(0.6, 0, 0.18))
+  | add(cyl(0.14, 0.25, axis=x, at=(2.15, 0, 0.18)))
+  | mat("gunmetal", color=(0.30, 0.32, 0.35), metallic=0.85, roughness=0.35)
+
+# Pistol grip, tilted back 15 degrees.
+grip = box(0.22, 0.2, 0.75)
+  | bevel(vertical, 0.05, segs=2)
+  | rot(0, -15, 0)
+  | move(-0.9, 0, -0.45)
+  | mat("rubber_black", color=(0.08, 0.08, 0.09), metallic=0.0, roughness=0.9)
+
+# Trigger guard: a U-shaped arc under the body, plus the trigger blade.
+guard = arc_tube(center=(-0.45, 0, -0.14), rx=0.2, rz=0.2, start=-180, end=0, r=0.03)
+  | mat("gunmetal", color=(0.30, 0.32, 0.35), metallic=0.85, roughness=0.35)
+trigger = box(0.04, 0.06, 0.16, at=(-0.5, 0, -0.22))
+  | mat("gunmetal", color=(0.30, 0.32, 0.35), metallic=0.85, roughness=0.35)
+
+# Spear shaft resting on top of the barrel, with a cone tip.
+_tip = cone(0.07, 0.0, 0.3) | rot(0, 90, 0) | move(2.83, 0, 0.33)
+spear = cyl(0.03, 3.6, axis=x, at=(0.9, 0, 0.33))
+  | add(_tip)
+  | mat("steel", color=(0.78, 0.80, 0.84), metallic=0.95, roughness=0.2)
+
+# Rubber band stretched from the muzzle sides back to the spear notch.
+band = tube([(2.1, 0.14, 0.18), (1.2, 0.0, 0.36), (2.1, -0.14, 0.18)], r=0.025)
+  | mat("band_orange", color=(0.85, 0.35, 0.15), metallic=0.0, roughness=0.6)

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Hard-Surface Modeling"
+  short_description: "Precision modeling for manufactured assets"
+  default_prompt: "Use $blender-hard-surface-modeling to handle the hard-surface modeling for this Blender request."

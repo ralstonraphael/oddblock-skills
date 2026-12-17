@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Rigging"
+  short_description: "Rig characters, creatures, props, and machines"
+  default_prompt: "Use $blender-rigging to handle the rigging for this Blender request."

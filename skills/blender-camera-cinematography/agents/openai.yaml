@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Camera & Cinematography"
+  short_description: "Design lenses, framing, and camera movement"
+  default_prompt: "Use $blender-camera-cinematography to handle the camera & cinematography for this Blender request."

@@ -1,3 +1,10 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Roblox stud texture: copied from your own Studio install by roblox_studs.py, not ours to ship
+skills/forma-roblox-modeling/assets/
+
+.env*
+*.pem
+*.key

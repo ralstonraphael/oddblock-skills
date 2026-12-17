@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0-draft",
+  "product": {
+    "id": "",
+    "manufacturer": "",
+    "family": "",
+    "sku": null,
+    "configuration": null,
+    "identity_status": "unresolved",
+    "fidelity_mode": "strict",
+    "approximation_authorization": null
+  },
+  "delivery_contract": {
+    "format": "glb",
+    "units": "m",
+    "up_axis": "Y",
+    "forward_axis": null,
+    "origin_role": "floor_footprint_center",
+    "floor_y_m": 0,
+    "node_naming": "snake_case",
+    "max_file_bytes": null,
+    "max_triangles": null,
+    "max_texture_edge_px": null,
+    "embedded_resources_only": true,
+    "compression": null,
+    "forbidden_extensions": []
+  },
+  "sources": [
+    {
+      "id": "",
+      "kind": null,
+      "url_or_supplied_path": null,
+      "title": null,
+      "revision": null,
+      "retrieved_at": null,
+      "locator": null,
+      "local_path": null,
+      "sha256": null,
+      "configuration_match": "unresolved"
+    }
+  ],
+  "images_used": [],
+  "dimensions": [
+    {
+      "id": "",
+      "role": null,
+      "part_ids": [],
+      "original_value": null,
+      "original_unit": null,
+      "applied_value": null,
+      "applied_unit": null,
+      "conversion_or_derivation": null,
+      "evidence_class": "unknown",
+      "source_ids": [],
+      "source_locator": null,
+      "assumption_id": null
+    }
+  ],
+  "conflicts": [],
+  "assumptions": [],
+  "required_missing_inputs": [],
+  "mechanism": {
+    "equipment_root_node": null,
+    "degrees_of_freedom": [],
+    "parts": [
+      {
+        "id": "",
+        "node_name": null,
+        "parent_id": null,
+        "rigid": true,
+        "local_length_axis": null,
+        "local_broad_axis": null,
+        "local_thin_axis": null,
+        "evidence_class": "unknown",
+        "source_ids": [],
+        "assumption_id": null
+      }
+    ],
+    "connections": [
+      {
+        "id": "",
+        "type": null,
+        "part_a": null,
+        "part_b": null,
+        "anchor_a_local_m": null,
+        "anchor_b_local_m": null,
+        "axis_a_local": null,
+        "axis_b_local": null,
+        "limits": null,
+        "clearance_m": null,
+        "position_tolerance_m": null,
+        "angle_tolerance_deg": null,
+        "evidence_class": "unknown",
+        "source_ids": [],
+        "assumption_id": null
+      }
+    ],
+    "intentional_contact_or_clearance_pairs": [],
+    "required_state_combinations": []
+  },
+  "animations": [
+    {
+      "name": "",
+      "degree_of_freedom_ids": [],
+      "start_state": {},
+      "end_state": {},
+      "endpoint_dimension_ids": [],
+      "duration_seconds": null,
+      "timing_evidence": "unknown",
+      "actuation": null,
+      "root_motion": null,
+      "coupled_controls": [],
+      "source_ids": [],
+      "assumption_ids": []
+    }
+  ],
+  "artifacts": {
+    "source_scene": null,
+    "raw_glb": null,
+    "final_glb": null,
+    "final_sha256": null,
+    "readme": null,
+    "triangles": null,
+    "file_bytes": null,
+    "compressor": { "name": null, "version": null, "flags": [] }
+  },
+  "verification": {
+    "tested_final_sha256": null,
+    "raw_structure": { "status": "unverified", "report": null },
+    "compressed_structure": { "status": "unverified", "report": null, "unsupported_extensions": [] },
+    "decoded_runtime": { "status": "unverified", "engine": null, "decoder": null, "report": null },
+    "joint_sweep": { "status": "unverified", "sampling": null, "subframes_included": false, "report": null },
+    "reference_match": { "status": "unverified", "measured_ratios": [], "views": [], "report": null },
+    "limitations": []
+  }
+}

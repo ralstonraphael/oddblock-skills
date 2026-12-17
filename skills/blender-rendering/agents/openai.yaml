@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Rendering"
+  short_description: "Configure polished Cycles and Eevee output"
+  default_prompt: "Use $blender-rendering to handle the rendering for this Blender request."

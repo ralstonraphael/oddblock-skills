@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Sculpting"
+  short_description: "Sculpt high-resolution organic and surface detail"
+  default_prompt: "Use $blender-sculpting to handle the sculpting for this Blender request."

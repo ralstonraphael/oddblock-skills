@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Mood Direction"
+  short_description: "Shape emotional atmosphere and presentation"
+  default_prompt: "Use $blender-mood-direction to handle the mood direction for this Blender request."

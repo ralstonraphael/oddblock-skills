@@ -1,0 +1,11 @@
+{
+  "fps": 30,
+  "shots": [
+    {"id":"01","camera":"Wide","frame":1,"frames":36,"mode":"hold","beat":"The rider is alone. The doors are closing.","review":[{"offset":0,"label":"Doors closing"}]},
+    {"id":"02","camera":"Seam","frame":37,"frames":15,"mode":"hold","beat":"Something huge wedges the door open.","review":[{"offset":0,"label":"Something blocks the door"}]},
+    {"id":"03","camera":"Reaction","frame":52,"frames":39,"mode":"hold","beat":"The rider recoils from the finger.","review":[{"offset":0,"label":"The rider recoils"}]},
+    {"id":"04","camera":"Wide","frame":91,"frames":36,"mode":"hold","beat":"The finger points to the floor.","review":[{"offset":0,"label":"A gesture toward the floor"}]},
+    {"id":"05","camera":"Low","frame":127,"frames":48,"mode":"hold","beat":"A tiny passenger needs help.","review":[{"offset":0,"label":"The late passenger"}]},
+    {"id":"06","camera":"Wide","frame":175,"frames":42,"mode":"hold","beat":"The rider turns to the door-open button.","review":[{"offset":0,"label":"A turn toward the button"}]}
+  ]
+}

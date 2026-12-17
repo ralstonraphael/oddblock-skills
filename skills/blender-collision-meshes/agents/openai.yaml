@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Collision Meshes"
+  short_description: "Build engine-ready collision proxies"
+  default_prompt: "Use $blender-collision-meshes to handle the collision meshes for this Blender request."

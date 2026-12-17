@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Square Stud Textures"
+  short_description: "Bake square studs onto pets, props and scenery"
+  default_prompt: "Use $roblox-studded-textures to add square studs to my model and show the original beside the baked result."

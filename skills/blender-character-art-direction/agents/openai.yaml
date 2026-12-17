@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Character Art Direction"
+  short_description: "Define archetypes, roles, and body language"
+  default_prompt: "Use $blender-character-art-direction to handle the character art direction for this Blender request."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Vehicle Modeling"
+  short_description: "Build vehicles, vessels, aircraft, and mechs"
+  default_prompt: "Use $blender-vehicle-modeling to handle the vehicle modeling for this Blender request."

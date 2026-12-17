@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chat voice"
+  short_description: "Casual, human messages for team chats and texts"
+  default_prompt: "Use $chat-voice to write this as a short casual message I can paste into Slack or Discord."

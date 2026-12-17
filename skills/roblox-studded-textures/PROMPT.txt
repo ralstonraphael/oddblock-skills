@@ -1,0 +1,5 @@
+Read roblox-studded-textures/SKILL.md and apply the square stud finish to my model in Blender. Work on a copy. Keep the original colors, markings, silhouette and rig. Use raised squares with a flat top and a soft bevel. Keep the eyes, mouth, lettering and fine details smooth.
+
+Match the spacing across the broad surfaces. Show me the same angle before and after, then check the back and a small inventory view. Fix stretched rows, seams or inverted bumps. If it moves, check a second pose.
+
+Bake a tangent-space normal map for my model's UVs. Give me the PNG, the edited .blend, the previews and the settings you used. Flag anything that needs work before Studio. Keep it local.

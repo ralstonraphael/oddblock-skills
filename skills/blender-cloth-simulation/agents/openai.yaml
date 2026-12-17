@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Cloth Simulation"
+  short_description: "Simulate and bake garments and fabric"
+  default_prompt: "Use $blender-cloth-simulation to handle the cloth simulation for this Blender request."

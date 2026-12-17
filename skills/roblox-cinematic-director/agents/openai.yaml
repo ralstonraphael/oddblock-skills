@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Cinematic Director"
+  short_description: "Direct Roblox cutscenes and design sound to picture"
+  default_prompt: "Use $roblox-cinematic-director to turn my brief into a playable scene with a clear character choice, a visual payoff and a natural return to play."

@@ -2,41 +2,47 @@
   <img src="assets/oddblock-banner.jpg" alt="Oddblock Skills" width="100%">
 </p>
 
-<p align="center">
-  <b>Agent skills from the team behind Spear The Fish on Roblox.</b><br>
-  The same instructions our agents follow to build our game, one skill at a time.
-</p>
+# Oddblock Skills
 
-<p align="center">
-  <a href="#install">Install</a> ·
-  <a href="#skills">Skills</a> ·
-  <a href="#roblox-thumbnail-lab">Thumbnail Lab</a> ·
-  <a href="#the-depth-method">The Depth Method</a> ·
-  <a href="#weapons-from-reference">Weapons from Reference</a> ·
-  <a href="https://discord.gg/hyUh2VCseQ">Discord</a>
-</p>
+Find a skill from a video, then [install it](#install) or open the example and paste the prompt into your project. Each skill is a folder of instructions for Claude Code or Codex. Some also include scripts and sample files.
 
----
-
-## Install
-
-Paste this into Claude Code or Codex to install a skill for your project. Replace `depth-method` with the skill you want.
-
-```text
-Clone or update https://github.com/ralstonraphael/oddblock-skills. Install skills/depth-method in my current project under .claude/skills/ for Claude Code or .agents/skills/ for Codex. Then tell me how to invoke it.
-```
-
-Invoke `/depth-method` in Claude Code or `$depth-method` in Codex. If it does not appear, start a new session in the project. To run the workflow directly in your current chat, use the prompt in [The Depth Method](#the-depth-method).
+**[Roblox](Roblox.md) · [Blender](Blender.md) · [Video, writing and other tools](More.md) · [Discord](https://discord.gg/hyUh2VCseQ)**
 
 ## Skills
 
-| Skill | What it makes | Needs |
-|---|---|---|
-| [**roblox-thumbnail-lab**](skills/roblox-thumbnail-lab) | Stage a Blender shot and compare covers or icons in a simulated Roblox Home feed | Python 3.9+, optional Blender 5.x and Pillow |
-| [**roblox-weapon-from-reference**](skills/roblox-weapon-from-reference) | A game-ready Roblox weapon from a reference image or a one-line idea | Blender |
-| [**depth-method**](skills/depth-method) | Aligned depth maps and editable Blender props checked against a reference | Python, Blender for modeling |
+| Saw this in a video? | Get the skill | Try it |
+| --- | --- | --- |
+| Preview a thumbnail in Roblox Home | [Thumbnail Lab](skills/roblox-thumbnail-lab) | [Phone and desktop test](#roblox-thumbnail-lab) |
+| Draw the robot icon without image generation | [Stud Icons](skills/roblox-stud-icons) | [Smooth and studded SVG](skills/roblox-stud-icons/START.md) |
+| Match the look of an icon pack | [Consistent Roblox Icons](skills/consistent-roblox-icons) | [Two prompts](skills/consistent-roblox-icons/references/prompts.md) · [Original pack by gvesster](https://gvesster.itch.io/free-icon-pack) |
+| Put your avatar in a cutscene | [Cinematic Director](skills/roblox-cinematic-director) | [Bridge escape](skills/roblox-cinematic-director/START.md) |
+| Make 181 animals in one style | [Animal Batch](skills/roblox-animal-batch) | [Start with three](skills/roblox-animal-batch/PROMPT.txt) |
+| Build two pets from one prompt | [One Prompt Pets](skills/roblox-one-prompt-pets) | [Dragon and fox](skills/roblox-one-prompt-pets/PROMPT.txt) |
+| Draw anime lightning and impacts | [White Layer Method](skills/roblox-vfx-flipbook) | [Lightning prompt](skills/roblox-vfx-flipbook/PROMPT.txt) |
+| Add raised studs to a model | [Studded Textures](skills/roblox-studded-textures) | [Starter prompt](skills/roblox-studded-textures/PROMPT.txt) |
+| Model from a depth map | [Depth Method](skills/depth-method) | [Radio example](#the-depth-method) |
+| Build a prop in code | [Forma](skills/forma-roblox-modeling) | [Example build](skills/forma-roblox-modeling/README.md#try-it-locally) |
+| Build a weapon from a picture | [Weapons from Reference](skills/roblox-weapon-from-reference) | [Gobble Rail](#weapons-from-reference) |
 
-More drop as we build them. Watch the repo or join the [Discord](https://discord.gg/hyUh2VCseQ) to catch them.
+### Browse by task
+
+- **[19 Roblox skills](Roblox.md)** cover icons, menus, thumbnails, animation, effects, pets, modeling and game design.
+- **[40 Blender skills](Blender.md)** cover modeling through export. Start with the workflow router for a multi-step job. This collection adapts [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and includes the upstream MIT license.
+- **[7 more creator tools](More.md)** cover video editing, reading frames, writing, industrial modeling and browser checks.
+
+## Install
+
+Copy this into **Claude Code or Codex** in the project you want to use. Replace `roblox-stud-icons` with the folder name you picked above. For the Blender collection, ask for the `blender-*` folders together.
+
+```text
+Clone https://github.com/ralstonraphael/oddblock-skills in a temporary folder. Find skills/roblox-stud-icons and read its SKILL.md. Copy the entire skill folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex in this project. Keep any existing version intact and ask before replacing it. Tell me which prerequisites I need and show me the starter prompt.
+```
+
+Start a new session if the skill doesn't appear. Use `/roblox-stud-icons` in Claude Code or `$roblox-stud-icons` in Codex. Try “Draw a gold key with a star-shaped handle. Show me a smooth version and a studded version at 32 pixels.”
+
+**Just trying a prompt?** Open the repo's `skills` directory in your coding assistant so the example paths resolve. You can read any `SKILL.md` on GitHub before running anything. Keep API keys out of prompts and Discord.
+
+**Need help?** In [Oddblock Studios](https://discord.gg/hyUh2VCseQ), search **#prompt-library** for the video topic. For setup problems, post the skill name, the app you used and the error in **#ai-help**. Share finished work in **#show-your-build**.
 
 ---
 
@@ -101,12 +107,14 @@ This is how we built the **Gobble Rail**, the Thanksgiving railgun in Spear The 
   <sub>Then it fires.</sub>
 </p>
 
-**You'll need:** Blender 4 or 5, Python 3 with `numpy` and `Pillow`. Optional: an [OpenRouter](https://openrouter.ai) key in `OPENROUTER_API_KEY` for concept sheets (about $0.14 each).
+**Requirements**
+
+Use Blender 4 or 5 and Python 3 with `numpy` and `Pillow`. Optional concept sheets use [OpenRouter](https://openrouter.ai). Check pricing before using the service.
 
 ---
 
 ## Show us what you build
 
-Post your builds in **#show-your-build** on our [Discord](https://discord.gg/hyUh2VCseQ). The best ones end up in a TikTok.
+Share your work in **#show-your-build** on [Discord](https://discord.gg/hyUh2VCseQ). Include the skill name and a screenshot so others can learn from it.
 
-<sub>Made by Oddblock Studios. MIT licensed: use it, change it, ship it.</sub>
+<sub>Oddblock Studios · [MIT license](LICENSE) · External tools and third-party assets have their own terms.</sub>

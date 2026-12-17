@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Horror Direction"
+  short_description: "Direct psychological and genre horror aesthetics"
+  default_prompt: "Use $blender-horror-direction to handle the horror direction for this Blender request."

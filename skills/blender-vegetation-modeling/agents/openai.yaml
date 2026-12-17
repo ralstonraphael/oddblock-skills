@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Vegetation Modeling"
+  short_description: "Create optimized trees, plants, and foliage"
+  default_prompt: "Use $blender-vegetation-modeling to handle the vegetation modeling for this Blender request."

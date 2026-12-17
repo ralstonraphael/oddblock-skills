@@ -1,0 +1,7 @@
+Read roblox-vfx-flipbook/SKILL.md. Make an anime lightning hit for my Roblox game using the White Layer Method.
+
+Start with the bolt and starhit examples. Use PhotoCraft's CLI to draw four white layers in code, one transparent 1024×1024 PNG per layer. Give me a soft glow, a blue rim, a pale blue middle and a white-hot core. Animate 16 frames in a 4×4 grid. Keep 4 px clear around every cell, including the glow.
+
+Make the lightning fork, flash on contact, then break the ring into streaks. Show me a tinted GIF in blue and purple before uploading anything or changing Studio. Wait for my approval.
+
+Once approved, tint and fire four ParticleEmitters together per effect. Sync the flash, brief hitstop and small camera shake to contact.

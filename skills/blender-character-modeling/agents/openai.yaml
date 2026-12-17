@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Character Modeling"
+  short_description: "Create production-ready human characters"
+  default_prompt: "Use $blender-character-modeling to handle the character modeling for this Blender request."
