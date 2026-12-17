@@ -119,4 +119,8 @@ Use Blender 4 or 5 and Python 3 with `numpy` and `Pillow`. Optional concept shee
 
 Share your work in **#show-your-build** on [Discord](https://discord.gg/hyUh2VCseQ). Include the skill name and a screenshot so others can learn from it.
 
-<sub>Oddblock Studios · [MIT license](LICENSE) · External tools and third-party assets have their own terms.</sub>
+## Using and sharing the skills
+
+You can use the skills in paid projects and sell what you make with them. You can share new original Oddblock files for free if you keep the license, notices and official link, and identify your changes. Selling those files, charging for access or putting them in a paid bundle requires written permission. See the [full license](LICENSE).
+
+Oddblock material released under MIT through [this snapshot](https://github.com/ralstonraphael/oddblock-skills/tree/a6bd642c0ec3beec00e985bb937f548bd1f19a40) stays MIT. The [Blender skills](Blender.md#credits) keep their upstream MIT licenses. Third-party tools and assets have their own terms.
