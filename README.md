@@ -4,6 +4,8 @@
 
 # Oddblock Skills
 
+> **All Oddblock skills are free.** If someone asks you to pay for the files, download them directly from [github.com/ralstonraphael/oddblock-skills](https://github.com/ralstonraphael/oddblock-skills).
+
 Find a skill from a video, then [install it](#install) or open the example and paste the prompt into your project. Each skill is a folder of instructions for Claude Code or Codex. Some also include scripts and sample files.
 
 **[Roblox](Roblox.md) · [Blender](Blender.md) · [Video, writing and other tools](More.md) · [Discord](https://discord.gg/hyUh2VCseQ)**
@@ -35,7 +37,7 @@ Find a skill from a video, then [install it](#install) or open the example and p
 Copy this into **Claude Code or Codex** in the project you want to use. Replace `roblox-stud-icons` with the folder name you picked above. For the Blender collection, ask for the `blender-*` folders together.
 
 ```text
-Clone https://github.com/ralstonraphael/oddblock-skills in a temporary folder. Find skills/roblox-stud-icons and read its SKILL.md. Copy the entire skill folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex in this project. Keep any existing version intact and ask before replacing it. Tell me which prerequisites I need and show me the starter prompt.
+Clone https://github.com/ralstonraphael/oddblock-skills in a temporary folder. Find skills/roblox-stud-icons and read its SKILL.md. Copy the entire skill folder into .claude/skills/ for Claude Code or .agents/skills/ for Codex in this project. Include the repo's root LICENSE as ODDBLOCK-LICENSE.txt in the copied folder and keep any licenses already inside. Keep any existing version intact and ask before replacing it. Tell me which prerequisites I need and show me the starter prompt.
 ```
 
 Start a new session if the skill doesn't appear. Use `/roblox-stud-icons` in Claude Code or `$roblox-stud-icons` in Codex. Try “Draw a gold key with a star-shaped handle. Show me a smooth version and a studded version at 32 pixels.”

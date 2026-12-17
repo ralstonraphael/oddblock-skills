@@ -5,6 +5,8 @@ description: Stage Roblox GFX shots from game assets in Blender. Use for manual 
 
 # Roblox thumbnail GFX
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Use the Studio → Blender → masked-compositing workflow demonstrated by gfxrhino. Build and finish the image with authored assets, lighting, materials, and layers. Use an image model only for an explicitly wanted finishing pass after the real render is reviewed.
 
 1. Confirm the target experience, current title, placement, and one real action the creative promises. Check the current models and how the first session delivers that promise. Sample live thumbnails from direct peers. Record what makes their images legible and what visual patterns the niche has overused. Public players and visits show demand, while CTR requires the owner's data.

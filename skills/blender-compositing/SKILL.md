@@ -13,6 +13,8 @@ metadata:
 
 # Compositing
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Pass-aware beauty stack. Subtle grade. Delivery-ready outputs.
 
 ## When to Use

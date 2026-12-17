@@ -5,6 +5,8 @@ description: Rewrite, edit, or generate prose and interface copy that is direct,
 
 # De-slop
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Make the writing sound like a competent person with a reason to write it. Preserve the author's meaning, factual claims, useful nuance, and recognizable voice. Remove patterns, not personality.
 
 ## Output contract

@@ -5,6 +5,8 @@ description: Add raised square stud textures to existing 3D pets, props, vehicle
 
 # Square stud textures for Roblox
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Give broad surfaces a repeating square with a flat top, rounded corners and a narrow bevel. Keep the silhouette intact. See the [original shark](assets/Before.png) and [baked result](assets/After.png). The [starter prompt](PROMPT.txt) works with a supplied model.
 
 ## Choose the surfaces first

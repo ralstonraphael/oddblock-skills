@@ -13,6 +13,8 @@ metadata:
 
 # Retopology
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Clean, purposeful topology for deformation, UVs, and performance. Quad-dominant. Animation-ready.
 
 ## When to Use

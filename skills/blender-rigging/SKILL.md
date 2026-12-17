@@ -13,6 +13,8 @@ metadata:
 
 # Rigging
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Functional rigs supporting intended motion. Clean deformation. Engine-compatible bone hierarchies.
 
 ## When to Use

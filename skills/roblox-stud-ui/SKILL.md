@@ -5,6 +5,8 @@ description: Design chunky stud-pattern Roblox menus, shops and HUDs in Figma or
 
 # Design a studded interface
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with one button and the smallest viewport it must survive. Ask what changes in play before deciding which layers to bake. A currency count, price, player name or translated action belongs in a live text layer.
 
 ## Build a reusable control

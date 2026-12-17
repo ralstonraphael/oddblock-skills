@@ -5,6 +5,8 @@ description: Build articulated Roblox creatures or props from Parts. Set Motor6D
 
 # Blocky Roblox models that actually articulate
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Building a voxel creature is easy. Building one whose joints rotate around the right
 places, survive animation without tearing, and stay compatible with the game's existing
 spawn/damage code is where the time goes. This skill is about the second part.

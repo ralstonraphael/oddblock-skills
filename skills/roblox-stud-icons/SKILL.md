@@ -5,6 +5,8 @@ description: Draws original, editable Roblox cartoon UI icons and packs in SVG, 
 
 # Draw Roblox stud icons
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Treat this as a drawing job. A prompt for a new subject requires new paths, not a palette swap or a badge on a stock square. Render the actual files and look at them. Keep requested subject counts separate from variants.
 
 Start with [the SVG robot](START.md) for a runnable example, or try a new subject below.

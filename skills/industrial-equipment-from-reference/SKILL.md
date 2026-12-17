@@ -5,6 +5,8 @@ description: Build or refine industrial equipment from manufacturer photos and s
 
 # Industrial equipment from reference
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Deliver recognizable, source-traceable equipment whose visible assembly remains coherent through motion. Separate technical validity, mechanical consistency, and fidelity to manufacturer evidence; none proves the others.
 
 ## Scope and routing

@@ -5,6 +5,8 @@ description: Design original voxel creatures and bosses for Roblox. Use for shar
 
 # Build a voxel creature
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Pick the construction method from the silhouette. For armor plates or feathers that each need their own size, use individually dimensioned boxes. For an organic head or long curling arm, sample a continuous shape on one grid. Keep corners square. Save the unmerged design so changes to the silhouette remain easy.
 
 ## Make the shape

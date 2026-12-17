@@ -9,6 +9,8 @@ metadata:
 
 # Blender Workflow Router
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Choose the smallest set of skills needed for the job. The skills below live in sibling folders. If a specialist is missing, follow the relevant [asset pipeline](references/core/asset-pipeline.md) steps with the tools available.
 
 ## Required operating standard

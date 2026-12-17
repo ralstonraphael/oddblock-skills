@@ -9,6 +9,8 @@ metadata:
 
 # Blender Procedural Modeling
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Choose the lightest procedural system that keeps the requested controls editable.
 
 - Read [Geometry Nodes](references/geometry-nodes/guide.md) for node groups, fields, instancing, scattering, and reusable generators.

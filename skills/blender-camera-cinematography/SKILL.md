@@ -13,6 +13,8 @@ metadata:
 
 # Camera Cinematography
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Intentional framing. Lens language. Motivated camera moves. Shot-ready cameras.
 
 ## When to Use

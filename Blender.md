@@ -1,5 +1,7 @@
 # Blender skills
 
+> **All Oddblock skills are free.** If someone asks you to pay for the files, download them directly from [github.com/ralstonraphael/oddblock-skills](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with the [workflow router](skills/blender-workflow-router/SKILL.md) if your project needs several steps. For a single job, pick the closest skill below.
 
 **Example request**

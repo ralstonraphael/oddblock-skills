@@ -5,6 +5,8 @@ description: Build batches of original stylized Roblox animals in Blender from a
 
 # Model a collection of Roblox animals
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with the user's brief or [try this example](PROMPT.txt). A number and a theme are enough. Honor a supplied list, visual references and requested outputs. Use the list length if no count is given. If the requested number conflicts with a fixed list, clarify which to follow. Only add rarities, habitats or gameplay categories if requested.
 
 ## 1. Sketch the lineup in a table

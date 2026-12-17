@@ -13,6 +13,8 @@ metadata:
 
 # Asset Optimization
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Enforce budgets. Clean geometry. Game-ready validation gate before export.
 
 ## When to Use

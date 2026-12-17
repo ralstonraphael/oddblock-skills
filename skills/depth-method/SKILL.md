@@ -5,6 +5,8 @@ description: Generate local Depth Anything V2 maps from a reference image and us
 
 # Depth Method
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Use the colour reference for contours, landmarks, and materials. Use relative depth for the ordering and relief of visible surfaces. A single view leaves thickness, hidden surfaces, scale, and sometimes camera angle ambiguous.
 
 ## Start in the chat

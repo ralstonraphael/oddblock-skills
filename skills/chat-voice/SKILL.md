@@ -5,6 +5,8 @@ description: Draft or shorten a casual Discord, Slack or group chat message. Use
 
 # Draft a chat message
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Write one message the user can paste. Match their capitalization and phrasing. Keep the facts, names, dates and commitments they supplied. If a detail matters and is uncertain, flag it separately. Drafting leaves the message unsent.
 
 - Put the point in the first line. Skip background that everyone in the channel already knows.

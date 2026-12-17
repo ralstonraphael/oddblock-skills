@@ -9,6 +9,8 @@ metadata:
 
 # Blender World Direction
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Read the one guide matching the setting. Combine guides only when the premise itself crosses settings.
 
 | Setting | Guide |

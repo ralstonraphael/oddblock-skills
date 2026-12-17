@@ -13,6 +13,8 @@ metadata:
 
 # Hair Groom
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Believable hair flow. Scalp coverage. Cards for games. Curves/particles for cinematic.
 
 ## When to Use

@@ -13,6 +13,8 @@ metadata:
 
 # Texture Workflow
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Bake high-poly detail to efficient texture sets. Optimize memory. Engine-ready outputs.
 
 ## When to Use

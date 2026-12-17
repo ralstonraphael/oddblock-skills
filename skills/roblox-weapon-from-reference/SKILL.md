@@ -5,6 +5,8 @@ description: Build and refine Roblox game weapons (and other 3D props) from refe
 
 # Roblox weapons from reference
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Turn the supplied design into a coherent 3D game asset. Preserve the design's distinctive silhouette and proportions while making its assembly and intended game behavior understandable.
 
 ## Scope and tools

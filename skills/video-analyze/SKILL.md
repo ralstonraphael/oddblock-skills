@@ -5,6 +5,8 @@ description: Read text from a local video, screen recording or blurry document p
 
 # Read text across frames
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 This local OCR workflow needs macOS Vision, the Swift compiler, FFmpeg, ffprobe, Python 3, NumPy and Pillow. The first run builds the Swift helper in the user's cache. Use a Python environment with the dependencies installed.
 
 ## Sample the footage

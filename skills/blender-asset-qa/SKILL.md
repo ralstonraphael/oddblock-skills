@@ -13,6 +13,8 @@ metadata:
 
 # QA Review
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Screenshot-backed review. Checklist gate. Explicit ship / no-ship.
 
 ## When to Use

@@ -5,6 +5,8 @@ description: Designs and builds original stylized Roblox companion models in Ble
 
 # One Prompt Pets
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Turn one request into finished editable Blender scenes. Work through design, construction, inspection and fixes in the same run. Follow the requested count. [The sample prompt](PROMPT.txt) asks for two. [Mochi](assets/three-quarter.png) is a runnable moon moth example.
 
 ## Starting point

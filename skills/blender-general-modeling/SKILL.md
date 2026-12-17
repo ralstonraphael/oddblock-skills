@@ -13,6 +13,8 @@ metadata:
 
 # Blender Modeler
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Foundation modeling skill for all Blender geometry work. Non-destructive by default. MCP-first execution.
 
 ## When to Use

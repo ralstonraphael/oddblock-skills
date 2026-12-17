@@ -5,6 +5,8 @@ description: Write, direct, storyboard, animate, edit or critique Roblox and Ble
 
 # Roblox Cinematic Director
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Own the viewer's attention from the last playable frame to the first meaningful input. Work as director, producer and editor. Use the user's brief and reference material as creative authority. Invent fresh staging when the direction is open. Existing implementation can identify technical constraints without becoming the aesthetic reference.
 
 Try the [six-second scene prompt](START.md) for a complete example.

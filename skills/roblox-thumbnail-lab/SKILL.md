@@ -5,6 +5,8 @@ description: Research a Roblox game's niche, create or iterate original Home thu
 
 # Roblox Thumbnail Lab
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Deliver the requested artwork or review. For a full run, combine the research, finished images, comparison preview and a recommendation. For a small revision, keep approved work intact and run only the relevant checks.
 
 ## Protect unreleased projects

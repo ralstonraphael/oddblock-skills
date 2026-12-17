@@ -5,6 +5,8 @@ description: Analyze an icon pack and create matching custom Roblox HUD, invento
 
 # Consistent Roblox icons
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with original icons or a pack the user has permission to use for this workflow. Before attaching files to an external service, check that the user permits the upload and the pack allows it. If sharing the references is off limits, describe the style locally and use only the written spec. Produce a reusable spec, a prompt for the new subjects, and a side-by-side check against the references. Use [the copyable prompts](references/prompts.md) when handing the workflow to a user or another model.
 
 ## 1. Analyze the reference icons

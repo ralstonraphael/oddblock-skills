@@ -5,6 +5,8 @@ description: Draws and previews layered Roblox VFX with the White Layer Method i
 
 # White Layer Method
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with [the lightning prompt](PROMPT.txt) or the user's own brief. The clip uses two separate drawings. [Bolt](assets/bolt/bolt.gif) crackles during the charge. [Starhit](assets/starhit/starhit.gif) flashes on contact and opens into a broken ring. The traveling 3D bolt, scenery, lighting and camera motion are separate parts of the showcase.
 
 ## Get a first preview

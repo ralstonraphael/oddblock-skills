@@ -9,6 +9,8 @@ metadata:
 
 # Blender Export
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Select exactly one target guide, then validate the imported result in the destination when that tool is available.
 
 | Target | Read |

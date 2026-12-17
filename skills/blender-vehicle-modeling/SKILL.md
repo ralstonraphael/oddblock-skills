@@ -13,6 +13,8 @@ metadata:
 
 # Vehicle Artist
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Proportion-driven vehicles. Clear body language. Manufacturing panel flow. Engine-ready LODs.
 
 ## When to Use

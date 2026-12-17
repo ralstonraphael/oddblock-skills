@@ -5,6 +5,8 @@ description: Build a hard-surface Roblox prop, tool or vehicle from a reference 
 
 # Forma for Roblox models
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Use the local Forma CLI for fast modeling and viewport checks. Keep the form editable. Use an existing reference when available. Start with one shape pass, compare it with the brief, and refine the largest visible issues first. Stop once the model passes the requested checks or the work budget is reached.
 
 After setup, run the bundled example from this skill folder.

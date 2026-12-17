@@ -13,6 +13,8 @@ metadata:
 
 # Vegetation Artist
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Believable plants. Card efficiency. Wind-ready pivots. Canopy LODs.
 
 ## When to Use

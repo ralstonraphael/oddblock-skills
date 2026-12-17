@@ -5,6 +5,8 @@ description: Audit a Roblox Studio interface, spot layout collisions, and compar
 
 # Check a Studio interface
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with the same screen, camera, UI scale and device on both sides. Compare an initial state and an active one, such as a shop with a long price, a selected item or an open keyboard. Keep the original screenshots.
 
 ## Compare two images

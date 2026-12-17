@@ -13,6 +13,8 @@ metadata:
 
 # VFX / FX
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Readable effects. Controlled simulation domains. Game sprites vs cinematic volumes.
 
 ## When to Use

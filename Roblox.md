@@ -1,5 +1,7 @@
 # Roblox creator skills
 
+> **All Oddblock skills are free.** If someone asks you to pay for the files, download them directly from [github.com/ralstonraphael/oddblock-skills](https://github.com/ralstonraphael/oddblock-skills).
+
 [All skills and installation](README.md) · [Blender skills](Blender.md)
 
 Looking for a video example? Start with the [SVG robot](skills/roblox-stud-icons/START.md), the [White Layer lightning prompt](skills/roblox-vfx-flipbook/PROMPT.txt), the [six-second cutscene](skills/roblox-cinematic-director/START.md) or the [Home feed preview](skills/roblox-thumbnail-lab/references/simulator.md).

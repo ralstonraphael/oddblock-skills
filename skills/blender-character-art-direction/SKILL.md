@@ -13,6 +13,8 @@ metadata:
 
 # Character Archetypes
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Use this skill to lock silhouette, materials, and proportion language for a role/race before modeling.
 
 ## References

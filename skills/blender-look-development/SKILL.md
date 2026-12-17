@@ -13,6 +13,8 @@ metadata:
 
 # Lookdev
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Material + light + camera loop. Screenshot compare. Stop when it reads.
 
 ## When to Use

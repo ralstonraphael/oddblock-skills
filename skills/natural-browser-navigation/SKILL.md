@@ -7,6 +7,8 @@ metadata:
 
 # Navigate through the visible interface
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with the tab, profile and browser the user selected. If the target account is ambiguous, identify it before acting. Use the browser tool's documented controls. Avoid hidden endpoints, injected page scripts and unrelated tabs.
 
 1. **Observe.** Read visible labels and accessibility information. Inspect a screenshot when layout, a menu or an overlay matters.

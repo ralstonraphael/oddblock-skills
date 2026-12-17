@@ -13,6 +13,8 @@ metadata:
 
 # Character Artist
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Production character modeling with animation-ready topology. Anatomy-accurate or intentionally stylized.
 
 ## When to Use

@@ -13,6 +13,8 @@ metadata:
 
 # Set Dressing
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Story through placement. Controlled clutter. Readable clusters.
 
 ## When to Use

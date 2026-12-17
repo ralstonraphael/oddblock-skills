@@ -13,6 +13,8 @@ metadata:
 
 # Collision Proxy
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Simple, stable colliders. Prefer primitives and convex pieces over render mesh.
 
 ## When to Use

@@ -13,6 +13,8 @@ metadata:
 
 # Animation
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Game-ready motion with clean keyframes. Readable silhouettes in motion. Engine-compatible export.
 
 ## When to Use

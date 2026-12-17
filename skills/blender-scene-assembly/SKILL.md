@@ -13,6 +13,8 @@ metadata:
 
 # Scene Assembly
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Layouts that scale. Clear collections. Linking/overrides for big sets.
 
 ## When to Use

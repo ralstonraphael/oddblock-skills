@@ -5,6 +5,8 @@ description: Turn a supplied recording into a finished edit or vertical clip. Us
 
 # Edit a recording
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Keep the recording intact. Use the editor or local media tools available in the project. This workflow expects a way to inspect the streams, hear the audio, view frames and render the result. FFmpeg and ffprobe work for many cuts. Check subtitle and text support before planning burned-in captions.
 
 ## Find the cut

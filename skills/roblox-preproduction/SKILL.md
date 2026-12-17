@@ -5,6 +5,8 @@ description: Turn Roblox gameplay references into a game concept, launch catalog
 
 # Plan a Roblox game loop
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Lead with the part the player can see change. For example, a player scavenges a broken wing, fits it to a glider and reaches an island they could only see from the starting platform. A useful pitch shows the obstacle, the action and the payoff.
 
 ## Study gameplay

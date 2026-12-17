@@ -13,6 +13,8 @@ metadata:
 
 # Cloth Sim
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Garment blockout → sim → art-direct → bake. Stable pins. Engine-friendly caches/shape keys.
 
 ## When to Use

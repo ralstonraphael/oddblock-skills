@@ -1,5 +1,7 @@
 # forma-roblox-modeling
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Build Roblox-ready hard-surface models (guns, launchers, tools, props, machines) by writing them as code in [Forma](https://github.com/wrong-nebula/forma), a ~1.7 MB Rust modeling engine made for AI agents. A 68-part toy launcher builds in about 0.14 s, so your agent can change one number, rebuild, look, and repeat as often as it needs.
 
 Forma builds the model. Blender (optional) adds the Roblox stud look, studio lighting, exploded views, and the FBX for Studio.

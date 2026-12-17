@@ -13,6 +13,8 @@ metadata:
 
 # Sculpting
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 High-frequency surface detail pass. Know when to sculpt vs model vs bake.
 
 ## When to Sculpt

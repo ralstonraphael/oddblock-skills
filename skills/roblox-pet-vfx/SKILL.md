@@ -5,6 +5,8 @@ description: Design, build, or repair anime-style Roblox pet and creature VFX th
 
 # Roblox pet VFX
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Start with the part that makes the creature recognizable. A convincing result still reads as that animal with the habitat and rarity layers muted. Use the flaming mane example as a quality reference. Give other animals their own behavior.
 
 ## Pick an actual feature

@@ -1,5 +1,7 @@
 # More creator skills
 
+> **All Oddblock skills are free.** If someone asks you to pay for the files, download them directly from [github.com/ralstonraphael/oddblock-skills](https://github.com/ralstonraphael/oddblock-skills).
+
 [All skills and installation](README.md)
 
 ## Make a video

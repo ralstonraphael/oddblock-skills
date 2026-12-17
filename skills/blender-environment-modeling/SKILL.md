@@ -13,6 +13,8 @@ metadata:
 
 # Environment Artist
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Modular, scalable environment production for games. Storytelling through space. Performance-conscious.
 
 ## When to Use

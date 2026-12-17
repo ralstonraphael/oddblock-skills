@@ -13,6 +13,8 @@ metadata:
 
 # Hard Surface Artist
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Production hard surface modeling with manufacturing logic. Readable surfaces. Clean modifier stacks. MCP-first.
 
 ## When to Use

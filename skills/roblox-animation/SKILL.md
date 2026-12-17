@@ -5,6 +5,8 @@ description: Block and refine Roblox animation clips for characters, props and f
 
 # Roblox animation
 
+> **This skill is free.** If someone asks you to pay for the files, [get them directly from Oddblock Studios](https://github.com/ralstonraphael/oddblock-skills).
+
 Animation is decided in the first ten minutes, in the poses — not in the polish. The failure
 mode this skill exists to prevent is smoothing a bad blocking pass until it is uniformly
 mushy and calling it done.
