@@ -14,6 +14,7 @@ Find a skill from a video, then [install it](#install) or open the example and p
 
 | Saw this in a video? | Get the skill | Try it |
 | --- | --- | --- |
+| Make a creature that evolves twice | [Beastforge](skills/beastforge) | [Three forms, one skeleton](#beastforge) · [312 pixel tiles](skills/beastforge/references/texture-pack.png) |
 | Build and rig pixel-textured creatures | [Runehide](skills/runehide) | [Eight body plans](#runehide) · [Rig demo](skills/runehide/references/rig.jpg) |
 | Preview a thumbnail in Roblox Home | [Thumbnail Lab](skills/roblox-thumbnail-lab) | [Phone and desktop test](#roblox-thumbnail-lab) |
 | Draw the robot icon without image generation | [Stud Icons](skills/roblox-stud-icons) | [Smooth and studded SVG](skills/roblox-stud-icons/START.md) |
@@ -29,7 +30,7 @@ Find a skill from a video, then [install it](#install) or open the example and p
 
 ### Browse by task
 
-- **[20 Roblox skills](Roblox.md)** cover icons, menus, thumbnails, animation, effects, pets, modeling and game design.
+- **[21 Roblox skills](Roblox.md)** cover icons, menus, thumbnails, animation, effects, pets, modeling and game design.
 - **[40 Blender skills](Blender.md)** cover modeling through export. Start with the workflow router for a multi-step job. This collection adapts [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and includes the upstream MIT license.
 - **[7 more creator tools](More.md)** cover video editing, reading frames, writing, industrial modeling and browser checks.
 
@@ -46,6 +47,18 @@ Start a new session if the skill doesn't appear. Use `/roblox-stud-icons` in Cla
 **Just trying a prompt?** Open the repo's `skills` directory in your coding assistant so the example paths resolve. You can read any `SKILL.md` on GitHub before running anything. Keep API keys out of prompts and Discord.
 
 **Need help?** In [Oddblock Studios](https://discord.gg/hyUh2VCseQ), search **#prompt-library** for the video topic. For setup problems, post the skill name, the app you used and the error in **#ai-help**. Share finished work in **#show-your-build**.
+
+---
+
+## Beastforge
+
+A calm tortoise grows a spiked shell, then a volcano. [Beastforge](skills/beastforge) builds all three forms from one recipe, with the same bones and the same texture, so a game can swap the mesh and keep the animations. It comes with 312 seamless pixel tiles, a fast draft mode, and notes on keeping creatures light on phones.
+
+[![Embershell grows from a small tortoise into a volcano.](skills/beastforge/references/embershell.jpg)](skills/beastforge)
+
+[See twelve more creatures](skills/beastforge/references/three-forms.jpg) · [Open the texture pack](skills/beastforge/references/texture-pack.png) · [Make your builds faster](skills/beastforge/references/speed.md)
+
+Use Python 3.9+ and Blender 5.x. It has been tested on a Mac with Blender 5.2.
 
 ---
 

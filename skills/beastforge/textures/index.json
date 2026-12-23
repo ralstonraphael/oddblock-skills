@@ -1,0 +1,154 @@
+{
+ "tile": 32,
+ "columns": 13,
+ "patterns": [
+  "scales",
+  "fine_scales",
+  "big_scales",
+  "armour",
+  "fur",
+  "long_fur",
+  "feathers",
+  "hide",
+  "wrinkles",
+  "belly",
+  "rings",
+  "spots",
+  "stripes",
+  "rosettes",
+  "shell",
+  "cracks",
+  "stone",
+  "crystal",
+  "ice",
+  "bark",
+  "leaves",
+  "slime",
+  "plates",
+  "web",
+  "studs",
+  "stars"
+ ],
+ "palettes": {
+  "moss": [
+   "10231d",
+   "183a2a",
+   "22563a",
+   "367a43",
+   "58a04a",
+   "8cc65a",
+   "c4e67c",
+   "f0fbb8"
+  ],
+  "jade": [
+   "0b0f2c",
+   "123a63",
+   "11587a",
+   "0f8186",
+   "18a88f",
+   "48cf97",
+   "9cf0b4",
+   "dcffd0"
+  ],
+  "ocean": [
+   "0a1030",
+   "12275a",
+   "184a86",
+   "1f74ae",
+   "2ea3cb",
+   "62cfdc",
+   "a8eee6",
+   "eafff4"
+  ],
+  "frost": [
+   "1f2a56",
+   "35508c",
+   "5580ba",
+   "80acd8",
+   "a9d0ea",
+   "cfe8f4",
+   "ecf8fb",
+   "ffffff"
+  ],
+  "lava": [
+   "1c0a1c",
+   "4a0f22",
+   "8c1c1c",
+   "cf3b0c",
+   "f56a10",
+   "ff9e24",
+   "ffd35a",
+   "fff6c4"
+  ],
+  "ember": [
+   "1e1026",
+   "47193a",
+   "7e2a40",
+   "b84a3c",
+   "e07a3e",
+   "f5ab55",
+   "fcd98a",
+   "fff5d0"
+  ],
+  "gold": [
+   "33163a",
+   "6d2b41",
+   "a04a3a",
+   "cd7440",
+   "eb9f4b",
+   "fbc365",
+   "ffe08c",
+   "fffbe0"
+  ],
+  "bone": [
+   "35203f",
+   "65394a",
+   "966354",
+   "c08f68",
+   "dfb988",
+   "f3d9ae",
+   "fdefcf",
+   "fffdf0"
+  ],
+  "rock": [
+   "120d18",
+   "241a28",
+   "3a2b38",
+   "56424a",
+   "77605f",
+   "9c8578",
+   "c4ae96",
+   "ebdcc0"
+  ],
+  "iron": [
+   "0b0c16",
+   "191b2b",
+   "2b3044",
+   "434b62",
+   "667188",
+   "94a1b0",
+   "c9d4d8",
+   "f7fcf8"
+  ],
+  "violet": [
+   "140a2c",
+   "2a1450",
+   "4a2382",
+   "7038b4",
+   "9a5bda",
+   "c088f2",
+   "e2baff",
+   "faeaff"
+  ],
+  "candy": [
+   "4a1546",
+   "7f2160",
+   "b93a78",
+   "e8608e",
+   "ff8fa8",
+   "ffbfc4",
+   "ffe2de",
+   "fffaf4"
+  ]
+ }
+}

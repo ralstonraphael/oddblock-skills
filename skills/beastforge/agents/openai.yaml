@@ -1,0 +1,4 @@
+interface:
+  display_name: "Beastforge"
+  short_description: "Build pixel creatures with three evolution forms in Blender"
+  default_prompt: "Use $beastforge to make an original creature with a base, a medium and an evolved form that share one rig and one pixel texture."
