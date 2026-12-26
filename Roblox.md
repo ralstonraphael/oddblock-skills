@@ -38,6 +38,12 @@ Looking for a video example? Start with the [SVG robot](skills/roblox-stud-icons
 | Shape a voxel boss with recessed glowing seams | [Voxel boss](skills/roblox-voxel-boss/SKILL.md) | Python and NumPy for the shape example |
 | Add raised studs to an existing mesh | [Studded textures](skills/roblox-studded-textures/SKILL.md) · [Starter prompt](skills/roblox-studded-textures/PROMPT.txt) | Blender and a UV-mapped model |
 
+## Lag and releases
+
+| I want to… | Open this skill | What you need |
+| --- | --- | --- |
+| Find what lags or breaks for real players, fix it and decide if I can publish | [Smooth Release](skills/roblox-smooth-release) · [Sample error report](skills/roblox-smooth-release/examples/sample-errors.csv) | Studio, Python 3.9+ and your Creator Hub error report |
+
 ## Models and game design
 
 | I want to… | Open this skill | What you need |

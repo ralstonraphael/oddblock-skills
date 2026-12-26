@@ -1,0 +1,6 @@
+Count,Severity,Type,First seen at,Message,,
+1240,Error,Client,Thu Dec 10 2026 17:19:30 GMT-0800 (Pacific Standard Time),Failed to load object. PBR textures may not be visible in game.,Workspace.Shop.Sign,
+310,Error,Client,Thu Dec 24 2026 12:14:25 GMT-0800 (Pacific Standard Time),Players.Player.PlayerGui.HUD.HudClient:41: attempt to index nil with 'Visible',,
+85,Warning,Client,Thu Dec 24 2026 12:20:11 GMT-0800 (Pacific Standard Time),Infinite yield possible on 'ReplicatedStorage.Remotes:WaitForChild("Daily")',,
+12,Error,Server,Thu Dec 24 2026 13:02:47 GMT-0800 (Pacific Standard Time),ServerScriptService.PlayerData:24: DataStore request was throttled,,
+1,Error,Server,Thu Dec 24 2026 13:36:00 GMT-0800 (Pacific Standard Time),Script has run for over 9.200 seconds,,

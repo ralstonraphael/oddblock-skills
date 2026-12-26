@@ -1,0 +1,69 @@
+Oddblock Skills License 1.0
+Copyright (c) 2026 Oddblock Studios
+
+Scope
+
+These terms apply to new original skills and other original material that
+Oddblock Studios first publishes in this repository after the snapshot below.
+For updates to existing files, they cover only the new original portions.
+
+https://github.com/ralstonraphael/oddblock-skills/tree/a6bd642c0ec3beec00e985bb937f548bd1f19a40
+
+Material that Oddblock Studios released under MIT through that snapshot stays
+under the MIT License reproduced below. These terms do not limit rights you
+already have under MIT or another license. Third-party material and material
+with a separate license keep their own terms, including the MIT licenses in
+the Blender skill folders.
+
+Permission
+
+Oddblock Studios grants you a worldwide, nonexclusive, royalty-free license
+to use, copy and modify the covered material for personal or commercial work.
+You may publish and sell what you create with the skills, including games,
+models, images, videos and client work. You may charge for installation or
+support services if access to the files is free and requires no purchase.
+
+You may share the covered material, including modified versions, for free.
+When sharing it, include this license, the copyright notices and the official
+free download link. Identify any changes you made.
+
+https://github.com/ralstonraphael/oddblock-skills
+
+No resale
+
+Without separate written permission from Oddblock Studios, you may not sell
+the covered material, charge for access to it or redistribute it as part of
+a paid bundle, course, membership or other paid offer. This applies to the
+files themselves, substantial portions and modified or repackaged versions.
+It does not restrict the sale of work you make using the skills.
+
+Warranty
+
+The covered material is provided "as is" without warranty of any kind.
+To the extent permitted by law, Oddblock Studios is not liable for claims
+or damages arising from its use.
+
+------------------------------------------------------------------------
+Earlier Oddblock material only
+
+MIT License
+
+Copyright (c) 2026 Oddblock Studios
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

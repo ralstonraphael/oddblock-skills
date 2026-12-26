@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roblox Smooth Release"
+  short_description: "Find and fix what lags or breaks for real Roblox players"
+  default_prompt: "Use $roblox-smooth-release on my Creator Hub error report. Rank every error, say what the player sees, and tell me if I can publish."

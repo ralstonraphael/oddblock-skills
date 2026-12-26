@@ -14,6 +14,7 @@ Find a skill from a video, then [install it](#install) or open the example and p
 
 | Saw this in a video? | Get the skill | Try it |
 | --- | --- | --- |
+| Find the lag your real players feel | [Smooth Release](skills/roblox-smooth-release) | [Error report to fixes](skills/roblox-smooth-release#try-it-in-claude-code-or-codex) · [Lag causes](skills/roblox-smooth-release/references/causes.md) |
 | Make a creature that evolves twice | [Beastforge](skills/beastforge) | [Three forms, one skeleton](#beastforge) · [312 pixel tiles](skills/beastforge/references/texture-pack.png) |
 | Build and rig pixel-textured creatures | [Runehide](skills/runehide) | [Eight body plans](#runehide) · [Rig demo](skills/runehide/references/rig.jpg) |
 | Preview a thumbnail in Roblox Home | [Thumbnail Lab](skills/roblox-thumbnail-lab) | [Phone and desktop test](#roblox-thumbnail-lab) |
@@ -30,7 +31,7 @@ Find a skill from a video, then [install it](#install) or open the example and p
 
 ### Browse by task
 
-- **[21 Roblox skills](Roblox.md)** cover icons, menus, thumbnails, animation, effects, pets, modeling and game design.
+- **[22 Roblox skills](Roblox.md)** cover icons, menus, thumbnails, animation, effects, pets, modeling, lag and game design.
 - **[40 Blender skills](Blender.md)** cover modeling through export. Start with the workflow router for a multi-step job. This collection adapts [arjun988/blender-skills](https://github.com/arjun988/blender-skills) and includes the upstream MIT license.
 - **[7 more creator tools](More.md)** cover video editing, reading frames, writing, industrial modeling and browser checks.
 
